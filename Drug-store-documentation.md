@@ -25,7 +25,8 @@ Era model
 
 Navigacijski dijagram
 ![Navigacijski dijagram](https://github.com/petarcrnjak/Drug-store/blob/master/img/dijagram.png)
-Popis skripti s opisom:
+
+### Popis skripti s opisom:
 
 aktivacija.php - Skripta koja se poziva kada korisnik aktivira korisnički račun putem linka koji mu je došao preko emaila.
 
