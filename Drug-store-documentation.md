@@ -28,49 +28,49 @@ Navigacijski dijagram
 
 ### Popis skripti s opisom:
 
-aktivacija.php - Skripta koja se poziva kada korisnik aktivira korisnički račun putem linka koji mu je došao preko emaila.
+* aktivacija.php - Skripta koja se poziva kada korisnik aktivira korisnički račun putem linka koji mu je došao preko emaila.
 
-aplikativnaStatistika.php -skripta koja nam omogučava da vidimo pregled sviđanja i ne sviđanja po nekom korisniku ili po lijekovima.
+* aplikativnaStatistika.php -skripta koja nam omogučava da vidimo pregled sviđanja i ne sviđanja po nekom korisniku ili po lijekovima.
 
-baza.class.php - ovdje se nalaze funkcije koje se koriste za upravljanje podacima iz baze podataka. Prvenstveno se radi o select, insert, update, delete.
+* baza.class.php - ovdje se nalaze funkcije koje se koriste za upravljanje podacima iz baze podataka. Prvenstveno se radi o select, insert, update, delete.
 
-definiranjeLijekova.php - omogućuje da prvo izaberemo kategoriju te nakon toga mozemo unesti novi lijek i njegovu cijenu.
+* definiranjeLijekova.php - omogućuje da prvo izaberemo kategoriju te nakon toga mozemo unesti novi lijek i njegovu cijenu.
 
-definiranjeAkcija.php - ovdje nam je omoguceno da odabirom neke od kategorija lijekova upišemo njegov id, kolko će posto biti lijek snižen i do kojeg će dana akcija vrijediti. Na kraju se upisuje u bazu u tablicu akcije.
+* definiranjeAkcija.php - ovdje nam je omoguceno da odabirom neke od kategorija lijekova upišemo njegov id, kolko će posto biti lijek snižen i do kojeg će dana akcija vrijediti. Na kraju se upisuje u bazu u tablicu akcije.
 
-Dislike.php Like.php -dvije identične skripte koje ze pozivaju kada korisnik stisne na poveznicu sviđa mi se ili ne sviđa mi se. Ona u bazu zapisuje koji korisnik je što označio.
+* Dislike.php Like.php -dvije identične skripte koje ze pozivaju kada korisnik stisne na poveznicu sviđa mi se ili ne sviđa mi se. Ona u bazu zapisuje koji korisnik je što označio.
 
-dnevnik.php - osnovna funkcija je da omogućuje biranje datuma te ispiše sve aktivnosti koje su se dogodile na aplikaciji poput prijava,registracija i sl. Može filtrirati i za pojedinog korisnika.
+* dnevnik.php - osnovna funkcija je da omogućuje biranje datuma te ispiše sve aktivnosti koje su se dogodile na aplikaciji poput prijava,registracija i sl. Može filtrirati i za pojedinog korisnika.
 
-dokumentacija.html - sadrži sve potrebe podatke o ovom projektnom zadatku. index.php - naslovna stranica projekta, pristupa se neovisno o tome kojem tipu korisnika spadate.
+* dokumentacija.html - sadrži sve potrebe podatke o ovom projektnom zadatku. index.php - naslovna stranica projekta, pristupa se neovisno o tome kojem tipu korisnika spadate.
 
-moji_racuni.php - sadrži prikaz svih izdanih računa nekog korisnika.
+* moji_racuni.php - sadrži prikaz svih izdanih računa nekog korisnika.
 
-o_autoru.php - sadrži osnovne podatke o autoru ovog zadatka.
+* o_autoru.php - sadrži osnovne podatke o autoru ovog zadatka.
 
-odjava.php- skripta koja omogućuje odjavu te time možete vidjeti samo ono što je dostupno neregistriranim korisnicima.
+* odjava.php- skripta koja omogućuje odjavu te time možete vidjeti samo ono što je dostupno neregistriranim korisnicima.
 
-otkljucavanje.php - skripta koja omogucuje da za određenog korisnika postavimo da mu je korisnički račun otključan ili ga zaključamo. Samim time dolazi korisniku mail s porukom radnje koju smo obavili.
+* otkljucavanje.php - skripta koja omogucuje da za određenog korisnika postavimo da mu je korisnički račun otključan ili ga zaključamo. Samim time dolazi korisniku mail s porukom radnje koju smo obavili.
 
-pomak.php - skripta koja služi da odaberemo pomak za vračanje vremena ili unaprijed.
+* pomak.php - skripta koja služi da odaberemo pomak za vračanje vremena ili unaprijed.
 
-postaviVrijeme.php - dohvati pomak vremena koji smo odredili i onda ga sprema u bazu i tada aplikacija radi na novom virtualnom vremenu.
+* postaviVrijeme.php - dohvati pomak vremena koji smo odredili i onda ga sprema u bazu i tada aplikacija radi na novom virtualnom vremenu.
 
-potvrdaRezervacije.php - omogućuje da se za određenu rezervaciju status potvrdi ili se pak ona odbije.
+* potvrdaRezervacije.php - omogućuje da se za određenu rezervaciju status potvrdi ili se pak ona odbije.
 
-prijava.php- sadrži mogućnost prijave koja ovisno o tipu korisnika koji posjedujete otvara mnoge mogućnosti aplikacije koje nisu svima dostupne.
+* prijava.php- sadrži mogućnost prijave koja ovisno o tipu korisnika koji posjedujete otvara mnoge mogućnosti aplikacije koje nisu svima dostupne.
 
-registracija.php - omogućuje da se registrirate i time steknete pravo registriranog korisnika.
+* registracija.php - omogućuje da se registrirate i time steknete pravo registriranog korisnika.
 
-rezervacija.php-omogućuje rezerviranja određenog lijeka neke kategorije.
+* rezervacija.php-omogućuje rezerviranja određenog lijeka neke kategorije.
 
-ukljuciSmarthy.php - potrebna skripta koja omogućuje da možemo dohvatiti predloške koje smo definirali.
+* ukljuciSmarthy.php - potrebna skripta koja omogućuje da možemo dohvatiti predloške koje smo definirali.
 
-zaboravljena.php-ako korisnik zaboravi svoju lozinku, upisom maila stize mu na mail nova generirana lozinka.
+* zaboravljena.php-ako korisnik zaboravi svoju lozinku, upisom maila stize mu na mail nova generirana lozinka.
 
-pcrnjak.css - sadrzi podatke o prikazu elemenata na ekranu.
+* pcrnjak.css - sadrzi podatke o prikazu elemenata na ekranu.
 
-korisnici.php- ispis svih korisnika iz baze
+* korisnici.php- ispis svih korisnika iz baze
 
  
 ## 5. Popis i opis koristenih tehnologija i alata
