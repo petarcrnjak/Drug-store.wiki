@@ -1,4 +1,3 @@
-# Dokumentacija
 ## 1. Opis zadatka
 
 Zadatak ovog projekta je bio napraviti web aplikaciju za lijekarnu sa različitim funkcijama. Podržava više tipova korisnika i prema tome svaki tip korisnika može vidjeti samo ono što je za njega predviđeno. Idemo redom:
