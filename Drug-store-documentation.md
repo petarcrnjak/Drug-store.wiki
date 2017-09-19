@@ -18,8 +18,8 @@ Sve što je trebalo napraviti u ovom zadatku je napravljeno kako je to zadano u 
  
 ## 3. Bitne odrednice projektnog rješenja (ERA model)
 
- Era model
 Era model
+![era model](https://github.com/petarcrnjak/Drug-store/blob/master/img/era.png)
  
 ## 4. Popis i opis skripata, mapa mjesta, navigacijski dijagram
 
